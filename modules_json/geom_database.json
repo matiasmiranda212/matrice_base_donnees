@@ -1,0 +1,212 @@
+{
+  "Modelisation_MONOVOL_BIVOL": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "MONOVOL/BIVOL"
+  },
+  "Choix_BTGV": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "BTGV"
+  },
+  "Bypass_Dome": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "Bypass Dôme"
+  },
+  "Bypass_Cloisonnement": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "Bypass Cloisonnement"
+  },
+  "Bypass_Coeur": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "Bypass Cœur"
+  },
+  "Debit_Boucle": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m3/h",
+    "key_word": "Débit Boucle"
+  },
+  "Debit_massique_ARE": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "kg/s",
+    "key_word": "Débit massique ARE"
+  },
+  "Beta1": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Beta1"
+  },
+  "Taux_recirculation_JC": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "Recirculation JC"
+  },
+  "Taux_recirculation_JF": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "%",
+    "key_word": "Recirculation JF"
+  },
+  "Definition_incondensables_bore": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Incondensables Bore"
+  },
+  "Profil_axial_puissance": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Profil axial de puissance"
+  },
+  "Couple_reference": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m5/s2",
+    "key_word": "Couple de référence"
+  },
+  "Volume_initial_accu": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m3",
+    "key_word": "Volume initial accumulateur"
+  },
+  "Pini_accu": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "barA",
+    "key_word": "Pini accu"
+  },
+  "KA2ACCU": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m-4",
+    "key_word": "KA2 ACCU"
+  },
+  "Coefficient_detente_isentropique": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Coefficient détente isentropique"
+  },
+  "CB_accu": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "CB accu"
+  },
+  "Pression_sortie_turbine": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "barA",
+    "key_word": "Pression sortie turbine"
+  },
+  "Definition_loi_IS": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Loi IS"
+  },
+  "Definition_loi_IJPP": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Loi IJPP"
+  },
+  "Definition_loi_isolement_vapeur": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Isolement vapeur"
+  },
+  "Definition_enceinte": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Définition enceinte"
+  },
+  "Volume_enceinte": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m3",
+    "key_word": "Volume enceinte"
+  },
+  "Position_breche_branche": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Position brèche"
+  },
+  "Taille_breche": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m2",
+    "key_word": "Taille brèche"
+  },
+  "Orientation_breche": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "degres",
+    "key_word": "Orientation brèche"
+  },
+  "Diametre_breche_RRA": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m",
+    "key_word": "Diamètre brèche RRA"
+  },
+  "Soupape_RRA": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "sans_unite",
+    "key_word": "Soupape RRA"
+  },
+  "Diametre_breche_joint_GMPP": {
+    "presence": false,
+    "documents": { "note": false, "courrier": false },
+    "coordonnees": {},
+    "unite": "m",
+    "key_word": "Diamètre joint GMPP"
+  }
+}

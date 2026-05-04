@@ -1,0 +1,52 @@
+# ============================================================
+# PIPELINE : EXTRACTION DATABASE
+# MODE SIMPLE — OE → NOTE / COURRIER
+# ============================================================
+
+pipeline:
+  name: extraction_database
+  version: "3.0"
+
+# ------------------------------------------------------------
+# PATHS
+# ------------------------------------------------------------
+paths:
+  working_dir: "."
+  donnees_etude: "template/donnees_etude.json"
+  modules_json: "/home/mmiranda/.scripts/database_matrice/modules_json"
+
+# ------------------------------------------------------------
+# OE
+# ------------------------------------------------------------
+structure:
+  oe_prefix: "OE"
+# ------------------------------------------------------------
+# DOCUMENTS (STRUCTURE DONNEES_ETUDE)
+# ------------------------------------------------------------
+documents:
+  types:
+    - note
+    - courrier
+
+# ------------------------------------------------------------
+# DATASETS (JSON PARAMÈTRES)
+# Tous sont appliqués à chaque document
+# ------------------------------------------------------------
+datasets:
+  geom:
+    file: "geom_database.json"
+# ------------------------------------------------------------
+# PDF MATCHING
+# ------------------------------------------------------------
+pdf:
+  extensions: [".pdf"]
+  match_mode: "contains"
+  case_insensitive: true
+
+# ------------------------------------------------------------
+# OUTPUT
+# ------------------------------------------------------------
+output:
+  file: "output_extraction.json"
+  indent: 2
+  ensure_ascii: false
